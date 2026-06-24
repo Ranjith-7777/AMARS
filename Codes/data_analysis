@@ -1,0 +1,7 @@
+import pandas as pd
+
+df = pd.read_csv(r"C:\Desktop\AMARS\data\raw\titanic.csv")
+
+print(df.shape)
+print(df.columns)
+print(df.isnull().sum())

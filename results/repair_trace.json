@@ -1,0 +1,11 @@
+{
+    "column": "Age",
+    "issue_type": "missing_value",
+    "candidate_scores": {
+        "mean": 0.955,
+        "median": 0.958,
+        "knn": 0.9843
+    },
+    "selected_method": "knn",
+    "validation_result": true
+}
