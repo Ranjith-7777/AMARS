@@ -1,0 +1,299 @@
+[
+    {
+        "timestamp": "2026-06-28T03:42:22.653650+00:00",
+        "column": "Age",
+        "method": "regression",
+        "trust_score": 0.9613,
+        "mae": 10.9302,
+        "rmse": 13.1056,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:22.741532+00:00",
+        "column": "Fare",
+        "method": "regression",
+        "trust_score": 0.9787,
+        "mae": 16.2027,
+        "rmse": 25.0153,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:22.818518+00:00",
+        "column": "Embarked",
+        "method": "frequency",
+        "trust_score": 0.9169,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:22.904942+00:00",
+        "column": "Age",
+        "method": "clip",
+        "trust_score": 0.62,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:22.993188+00:00",
+        "column": "Fare",
+        "method": "clip",
+        "trust_score": 0.6275,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:36.018900+00:00",
+        "column": "age",
+        "method": "regression",
+        "trust_score": 0.9774,
+        "mae": 10.8873,
+        "rmse": 13.4301,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:48.688073+00:00",
+        "column": "hours_per_week",
+        "method": "regression",
+        "trust_score": 0.9827,
+        "mae": 7.7148,
+        "rmse": 12.1219,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:49.205206+00:00",
+        "column": "workclass",
+        "method": "frequency",
+        "trust_score": 0.9271,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:49.731030+00:00",
+        "column": "occupation",
+        "method": "frequency",
+        "trust_score": 0.9263,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:50.256168+00:00",
+        "column": "native_country",
+        "method": "frequency",
+        "trust_score": 0.9271,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:50.420386+00:00",
+        "column": "age",
+        "method": "clip",
+        "trust_score": 0.6275,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:50.592134+00:00",
+        "column": "hours_per_week",
+        "method": "clip",
+        "trust_score": 0.6275,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:50.872042+00:00",
+        "column": "age",
+        "method": "regression",
+        "trust_score": 0.9707,
+        "mae": 5.0856,
+        "rmse": 6.807,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:50.957571+00:00",
+        "column": "trestbps",
+        "method": "regression",
+        "trust_score": 0.9776,
+        "mae": 13.7006,
+        "rmse": 18.5814,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:51.054034+00:00",
+        "column": "chol",
+        "method": "regression",
+        "trust_score": 0.9814,
+        "mae": 34.6846,
+        "rmse": 45.9226,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:51.102947+00:00",
+        "column": "ca",
+        "method": "frequency",
+        "trust_score": 0.9371,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:51.135634+00:00",
+        "column": "thal",
+        "method": "frequency",
+        "trust_score": 0.89,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:51.210713+00:00",
+        "column": "trestbps",
+        "method": "clip",
+        "trust_score": 0.6275,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:51.263275+00:00",
+        "column": "chol",
+        "method": "clip",
+        "trust_score": 0.6275,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:52.055432+00:00",
+        "column": "tenure",
+        "method": "regression",
+        "trust_score": 0.9412,
+        "mae": 9.66,
+        "rmse": 14.6351,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:52.894734+00:00",
+        "column": "MonthlyCharges",
+        "method": "regression",
+        "trust_score": 0.9501,
+        "mae": 16.864,
+        "rmse": 21.2595,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:53.690854+00:00",
+        "column": "TotalCharges",
+        "method": "regression",
+        "trust_score": 0.9491,
+        "mae": 558.4981,
+        "rmse": 844.6312,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:53.872931+00:00",
+        "column": "InternetService",
+        "method": "frequency",
+        "trust_score": 0.9265,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:42:54.032364+00:00",
+        "column": "Contract",
+        "method": "frequency",
+        "trust_score": 0.9268,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:44:03.923725+00:00",
+        "column": "age",
+        "method": "regression",
+        "trust_score": 0.9817,
+        "mae": 8.2406,
+        "rmse": 10.2471,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:45:13.778887+00:00",
+        "column": "duration",
+        "method": "regression",
+        "trust_score": 0.9865,
+        "mae": 165.9732,
+        "rmse": 248.2742,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:46:23.073878+00:00",
+        "column": "campaign",
+        "method": "regression",
+        "trust_score": 0.9872,
+        "mae": 1.5533,
+        "rmse": 2.5718,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:46:23.813220+00:00",
+        "column": "job",
+        "method": "frequency",
+        "trust_score": 0.9268,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:46:24.587021+00:00",
+        "column": "marital",
+        "method": "frequency",
+        "trust_score": 0.9268,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:46:25.352820+00:00",
+        "column": "education",
+        "method": "frequency",
+        "trust_score": 0.9265,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:46:25.646923+00:00",
+        "column": "age",
+        "method": "clip",
+        "trust_score": 0.6275,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:46:25.872093+00:00",
+        "column": "duration",
+        "method": "clip",
+        "trust_score": 0.6275,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    },
+    {
+        "timestamp": "2026-06-28T03:46:26.043815+00:00",
+        "column": "campaign",
+        "method": "clip",
+        "trust_score": 0.6275,
+        "mae": null,
+        "rmse": null,
+        "validation_passed": true
+    }
+]

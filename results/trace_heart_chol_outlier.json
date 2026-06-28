@@ -1,0 +1,57 @@
+{
+    "amars_version": "1.0.0",
+    "timestamp": "2026-06-28T04:36:43.884296+00:00",
+    "column": "chol",
+    "issue_type": "outlier",
+    "candidate_trust_scores": {
+        "clip": 0.6275,
+        "median_replace": 0.6125,
+        "log_transform": 0.3089
+    },
+    "score_breakdowns": {
+        "clip": {
+            "completeness": 0.0,
+            "distribution": 1.0,
+            "agreement": 0.75,
+            "reliability": 0.85,
+            "trust_score": 0.6275
+        },
+        "median_replace": {
+            "completeness": 0.0,
+            "distribution": 1.0,
+            "agreement": 0.75,
+            "reliability": 0.75,
+            "trust_score": 0.6125
+        },
+        "log_transform": {
+            "completeness": 0.0,
+            "distribution": 0.1198,
+            "agreement": 0.75,
+            "reliability": 0.78,
+            "trust_score": 0.3089
+        }
+    },
+    "selected_method": "clip",
+    "validation_passed": true,
+    "validation_checks": {
+        "no_new_nulls_introduced": true,
+        "numeric_type_preserved": true,
+        "outliers_reduced": true,
+        "median_stable": true,
+        "std_acceptable": true
+    },
+    "ranked_candidates": [
+        [
+            "clip",
+            0.6275
+        ],
+        [
+            "median_replace",
+            0.6125
+        ],
+        [
+            "log_transform",
+            0.3089
+        ]
+    ]
+}

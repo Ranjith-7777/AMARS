@@ -1,0 +1,82 @@
+{
+    "amars_version": "1.0.0",
+    "timestamp": "2026-06-28T04:36:15.047647+00:00",
+    "column": "age",
+    "issue_type": "missing_value",
+    "candidate_trust_scores": {
+        "mean": 0.9414,
+        "median": 0.9489,
+        "knn": 0.9714,
+        "regression": 0.9774,
+        "log_regression": 0.9669
+    },
+    "score_breakdowns": {
+        "mean": {
+            "completeness": 1.0,
+            "distribution": 1.0,
+            "agreement": 0.9319,
+            "reliability": 0.7,
+            "trust_score": 0.9414
+        },
+        "median": {
+            "completeness": 1.0,
+            "distribution": 1.0,
+            "agreement": 0.9319,
+            "reliability": 0.75,
+            "trust_score": 0.9489
+        },
+        "knn": {
+            "completeness": 1.0,
+            "distribution": 1.0,
+            "agreement": 0.9319,
+            "reliability": 0.9,
+            "trust_score": 0.9714
+        },
+        "regression": {
+            "completeness": 1.0,
+            "distribution": 1.0,
+            "agreement": 0.9319,
+            "reliability": 0.94,
+            "trust_score": 0.9774
+        },
+        "log_regression": {
+            "completeness": 1.0,
+            "distribution": 1.0,
+            "agreement": 0.9319,
+            "reliability": 0.87,
+            "trust_score": 0.9669
+        }
+    },
+    "selected_method": "regression",
+    "validation_passed": true,
+    "validation_checks": {
+        "no_missing_values": true,
+        "numeric_type_preserved": true,
+        "valid_range": true,
+        "distribution_mean_stable": true,
+        "distribution_std_stable": true,
+        "effect_size_acceptable": true
+    },
+    "ranked_candidates": [
+        [
+            "regression",
+            0.9774
+        ],
+        [
+            "knn",
+            0.9714
+        ],
+        [
+            "log_regression",
+            0.9669
+        ],
+        [
+            "median",
+            0.9489
+        ],
+        [
+            "mean",
+            0.9414
+        ]
+    ]
+}

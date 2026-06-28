@@ -1,11 +1,70 @@
 {
+    "amars_version": "1.0.0",
+    "timestamp": "2026-06-27T02:11:31.916512+00:00",
     "column": "Age",
     "issue_type": "missing_value",
-    "candidate_scores": {
-        "mean": 0.955,
-        "median": 0.958,
-        "knn": 0.9843
+    "candidate_trust_scores": {
+        "mean": 0.7989,
+        "median": 0.801,
+        "knn": 0.8333,
+        "regression": 0.8359
     },
-    "selected_method": "knn",
-    "validation_result": true
+    "score_breakdowns": {
+        "mean": {
+            "completeness": 1.0,
+            "distribution": 0.6548,
+            "validation": 1.0,
+            "reliability": 0.35,
+            "trust_score": 0.7989
+        },
+        "median": {
+            "completeness": 1.0,
+            "distribution": 0.6493,
+            "validation": 1.0,
+            "reliability": 0.375,
+            "trust_score": 0.801
+        },
+        "knn": {
+            "completeness": 1.0,
+            "distribution": 0.7194,
+            "validation": 1.0,
+            "reliability": 0.45,
+            "trust_score": 0.8333
+        },
+        "regression": {
+            "completeness": 1.0,
+            "distribution": 0.7329,
+            "validation": 1.0,
+            "reliability": 0.44,
+            "trust_score": 0.8359
+        }
+    },
+    "selected_method": "regression",
+    "validation_passed": true,
+    "validation_checks": {
+        "no_missing_values": true,
+        "numeric_type_preserved": true,
+        "valid_range": true,
+        "distribution_mean_stable": true,
+        "distribution_std_stable": true,
+        "ks_test_pass": true
+    },
+    "ranked_candidates": [
+        [
+            "regression",
+            0.8359
+        ],
+        [
+            "knn",
+            0.8333
+        ],
+        [
+            "median",
+            0.801
+        ],
+        [
+            "mean",
+            0.7989
+        ]
+    ]
 }

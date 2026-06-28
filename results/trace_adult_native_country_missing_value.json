@@ -1,0 +1,43 @@
+{
+    "amars_version": "1.0.0",
+    "timestamp": "2026-06-28T04:36:41.831354+00:00",
+    "column": "native_country",
+    "issue_type": "missing_value",
+    "candidate_trust_scores": {
+        "mode": 0.8984,
+        "frequency": 0.9271
+    },
+    "score_breakdowns": {
+        "mode": {
+            "completeness": 1.0,
+            "distribution": 0.9898,
+            "agreement": 0.75,
+            "reliability": 0.68,
+            "trust_score": 0.8984
+        },
+        "frequency": {
+            "completeness": 1.0,
+            "distribution": 0.9989,
+            "agreement": 0.75,
+            "reliability": 0.85,
+            "trust_score": 0.9271
+        }
+    },
+    "selected_method": "frequency",
+    "validation_passed": true,
+    "validation_checks": {
+        "no_missing_values": true,
+        "no_new_categories": true,
+        "frequency_distribution_stable": true
+    },
+    "ranked_candidates": [
+        [
+            "frequency",
+            0.9271
+        ],
+        [
+            "mode",
+            0.8984
+        ]
+    ]
+}

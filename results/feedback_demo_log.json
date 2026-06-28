@@ -1,0 +1,722 @@
+[
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 10.4016,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 10.831,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 11.9023,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 8.2187,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 7.1398,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 7.1,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 7.2267,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 6.4316,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 22.2128,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 22.0881,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 10.1273,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 6.6103,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 11.8599,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 11.9131,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 12.226,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 9.4995,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 7.6648,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 7.6333,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 7.2933,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 6.4211,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 22.8424,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 22.5838,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 8.8804,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 6.7515,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 11.6773,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 11.4225,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 12.3709,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 10.095,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 6.6104,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 6.5667,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 6.8067,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 5.4963,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 22.1421,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 22.2557,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 10.4568,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 6.8862,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 11.9452,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 12.0915,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 11.7361,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 10.028,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 9.244,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 9.5333,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 8.1533,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 6.5425,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 22.5148,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 22.4957,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 8.8497,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 6.882,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 10.7112,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 10.7628,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 12.1776,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 9.6538,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 8.3785,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 8.5333,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 8.1467,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 6.8576,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 21.8647,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 21.6378,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 10.1131,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 6.6232,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 10.9281,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 11.0211,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 11.7535,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 9.8876,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 7.8639,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 7.8333,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 6.82,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 6.8421,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 21.8419,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 21.7997,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 9.2616,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 6.9661,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 13.8585,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 13.5927,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 14.3624,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 11.4867,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 7.6336,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 7.5667,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 7.0267,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 6.9184,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 21.8758,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 21.7173,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 9.9395,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 6.6753,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 12.2217,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 11.9261,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 12.1406,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 9.8486,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 7.3454,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 7.1667,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 7.4933,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 6.1523,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 21.8593,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 21.6335,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 8.5509,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 7.052,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 12.5786,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 12.3732,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 13.2514,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 10.8868,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 6.6429,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 6.5,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 6.2133,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 7.1311,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 22.0348,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 22.0469,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 8.0509,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 7.2068,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "mean",
+    "mae": 13.423,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "median",
+    "mae": 13.2841,
+    "validation_passed": true
+  },
+  {
+    "column": "Age",
+    "method": "knn",
+    "mae": 13.9083,
+    "validation_passed": false
+  },
+  {
+    "column": "Age",
+    "method": "regression",
+    "mae": 10.6953,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "mean",
+    "mae": 7.0258,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "median",
+    "mae": 6.8333,
+    "validation_passed": true
+  },
+  {
+    "column": "age",
+    "method": "knn",
+    "mae": 7.2733,
+    "validation_passed": false
+  },
+  {
+    "column": "age",
+    "method": "regression",
+    "mae": 6.0406,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "mean",
+    "mae": 22.3046,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "median",
+    "mae": 22.2145,
+    "validation_passed": false
+  },
+  {
+    "column": "tenure",
+    "method": "knn",
+    "mae": 8.7347,
+    "validation_passed": true
+  },
+  {
+    "column": "tenure",
+    "method": "regression",
+    "mae": 6.6602,
+    "validation_passed": true
+  }
+]
